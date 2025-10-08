@@ -9,6 +9,9 @@ plugins:
 minima:
   skin: dark
 
+
+
+
 readme_index:
   enabled: true
   remove_originals: true
